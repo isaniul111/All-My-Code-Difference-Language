@@ -1,0 +1,15 @@
+//loop: for,while,do while
+#include<stdio.h>
+int main()
+{
+    int i;
+    for(i=1; i<=10; i++)   //for(initialization;condition;couter update)
+        {
+
+            printf("%d\n",i);
+        }
+
+
+    getch();
+
+}

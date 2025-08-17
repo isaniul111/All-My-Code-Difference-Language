@@ -1,0 +1,12 @@
+<math.h>
+
+
+1.abs()
+2.sqrt()
+3.pow()
+4.log()
+5.log10()
+6.exp()
+7.sin()
+8.cos()
+9.tan()
